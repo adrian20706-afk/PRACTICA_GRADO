@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ofertas</title>
+    <meta name="description" content="Ofertas y promociones de pádel">
+    <link rel="stylesheet" href="ofertas.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo"><h1>Club Pádel</h1></div>
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="instalaciones.html">Instalaciones</a>
+        <a href="ofertas.html">Ofertas</a>
+    </nav>
+</header>
+
+<main>
+    <select id="filtro">
+        <option value="all">Todas</option>
+        <option value="bono">Bonos</option>
+        <option value="promo">Promociones</option>
+    </select>
+
+    <div class="ofertas-grid">
+        <div class="oferta-card bono fade">
+            <h3>Bono 10 partidos</h3>
+            <p class="precio">120 €</p>
+        </div>
+
+        <div class="oferta-card promo fade">
+            <h3>Fin de semana</h3>
+            <p class="precio">20 €</p>
+        </div>
+    </div>
+</main>
+
+<script src="scroll.js"></script>
+<script src="filtro.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 90px;
+    background: #0b3d2e;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 1000;
+}
+
+.logo h1 {
+    font-size: 24px;
+}
+
+/* NAV */
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* CONTENIDO */
+main {
+    padding-top: 200px; /* header + margen */
+}
+
+/* SECCIONES */
+.section {
+    padding: 80px 40px;
+}
+
+.section:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.section h2 {
+    color: #0b3d2e;
+    margin-bottom: 20px;
+}
+
+.section p {
+    font-size: 18px;
+    max-width: 800px;
+}
+
+/* BOTÓN */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: #1abc9c;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #17a589;
+}
+
+/* IMAGEN PISTA (PLACEHOLDER) */
+.imagen-pista {
+    margin-top: 30px;
+    width: 100%;
+    height: 250px;
+    background: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+/* ----------------- RESPONSIVE ----------------- */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 1024px) {
+    .header {
+        padding: 0 20px;
+        flex-direction: column;
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .logo h1 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .nav a {
+        margin-left: 15px;
+        font-size: 16px;
+    }
+
+    main {
+        padding-top: 180px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+
+    .section p {
+        font-size: 16px;
+    }
+
+    .btn {
+        padding: 8px 14px;
+    }
+
+    .imagen-pista {
+        height: 200px;
+        font-size: 16px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding: 10px 15px;
+    }
+
+    .nav {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .nav a {
+        margin: 5px 0;
+        font-size: 15px;
+    }
+
+    main {
+        padding-top: 160px;
+    }
+
+    .section {
+        padding: 50px 15px;
+    }
+
+    .section h2 {
+        font-size: 22px;
+    }
+
+    .section p {
+        font-size: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .imagen-pista {
+        height: 180px;
+        font-size: 14px;
+    }
+}
+
+/* Pantallas muy pequeñas (móviles pequeños) */
+@media (max-width: 480px) {
+    .header {
+        padding: 10px;
+    }
+
+    .logo h1 {
+        font-size: 20px;
+    }
+
+    .nav a {
+        font-size: 14px;
+    }
+
+    .section h2 {
+        font-size: 20px;
+    }
+
+    .section p {
+        font-size: 14px;
+    }
+
+    .imagen-pista {
+        height: 150px;
+        font-size: 12px;
+    }
+}
